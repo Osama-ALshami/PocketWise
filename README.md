@@ -4,12 +4,6 @@ A clean, offline-first personal daily expense & monthly budget tracker for Andro
 
 ---
 
-## نبذة سريعة (العربية)
-
-**PocketWise** هو تطبيق أندرويد شخصي لتتبع المصروفات اليومية وإدارة الميزانية الشهرية يعمل **بدون إنترنت بالكامل** . يتيح لك تسجيل وتعديل المصروفات بالجنيه المصري (`ج.م`) مع التحقق الفوري من المدخلات، البحث والتصفية حسب الفئة، استعراض تحليلات الإنفاق عبر مخطط دائري تفاعلي، ومشاركة ملخصك الشهري بضغطة زر — مع حفظ جميع البيانات محليًا على جهازك باستخدام **Preferences DataStore**.
-
----
-
 ## Features
 
 - **Home Dashboard (`الرئيسية`)** — Time-of-day greeting, monthly budget summary card with animated progress bar and 85%+ / over-budget warning banner, top spending categories highlight, recent 5 expenses, and quick `+` FAB.
