@@ -22,11 +22,13 @@ A clean, offline-first personal daily expense & monthly budget tracker for Andro
 
 ## Screenshots
 
-Place app screenshots inside [`docs/screenshots/`](docs/screenshots/) and reference them below:
+| Home (`الرئيسية`) | History (`السجل`) | Analytics (`التحليلات`) |
+| :---: | :---: | :---: |
+| ![Home](docs/screenshots/home.png) | ![History](docs/screenshots/History.png) | ![Analytics](docs/screenshots/analytics.png) |
 
-| Home (Light) | Home (Dark) | History | Analytics |
-| :---: | :---: | :---: | :---: |
-| ![Home Light](docs/screenshots/home_light.png) | ![Home Dark](docs/screenshots/home_dark.png) | ![History](docs/screenshots/history.png) | ![Analytics](docs/screenshots/analytics.png) |
+| Add & Validation | Delete Confirmation | Settings (Dark Mode) |
+| :---: | :---: | :---: |
+| ![Add Expense Validation](docs/screenshots/add-validation.png) | ![Delete Dialog](docs/screenshots/delete-dialog.png) | ![Settings Dark](docs/screenshots/settings-dark.png) |
 
 ---
 
