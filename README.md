@@ -16,7 +16,7 @@ A clean, offline-first personal daily expense & monthly budget tracker for Andro
 
 ## Screenshots
 
-| Home (`الرئيسية`) | History (`السجل`) | Analytics (`التحليلات`) |
+| Home | History | Analytics |
 | :---: | :---: | :---: |
 | ![Home](docs/screenshots/home.png) | ![History](docs/screenshots/History.png) | ![Analytics](docs/screenshots/analytics.png) |
 
