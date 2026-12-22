@@ -1,0 +1,42 @@
+# Gradle & build outputs
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local environment & signing
+local.properties
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ user & cache files
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/shelf/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetDropDown.xml
+.idea/deploymentTargetSelector.xml
+.idea/other.xml
+.idea/misc.xml
+.idea/gradle.xml
+.idea/vcs.xml
+
+# Native / profiling / captures
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
